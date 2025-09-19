@@ -1,4 +1,15 @@
 -- SQLBook: Code
+CREATE TABLE medication_stock(
+    medication_id SERIAL PRIMARY KEY,
+	medication_name TEXT NOT NULL,
+	numbers NUMERIC NOT NULL
+);
+INSERT INTO medication_stock ( medication_name, numbers ) VALUES
+('Wang zian',1),
+('Wei zixiang',1),
+('Xiao yang',1),
+('Xie chengze',1);
+-- SQLBook: Code
 SELECT name, age FROM patients;
 -- SQLBook: Code
 SELECT name, specialization FROM doctors WHERE specialization = 'Cardiology'
